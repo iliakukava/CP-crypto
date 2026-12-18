@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CourseProject.Client/CourseProject.Client.csproj" />
+  <Project Path="CourseProject.Crypto/CourseProject.Crypto.csproj" />
+  <Project Path="CourseProject.Rc6Check/CourseProject.Rc6Check.csproj" />
+  <Project Path="CourseProject.Server/CourseProject.Server.csproj" />
+</Solution>
